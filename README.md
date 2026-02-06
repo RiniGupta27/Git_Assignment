@@ -1,20 +1,7 @@
-Exercise 1: Basic Git Workflow
-This is my first Git assignment.
+# Git Assignment
 
+This repository contains Git exercises completed as part of the assignment.
 
-
-
-
-<!-- <<<<<<< HEAD
-
-
-This line is added in main branch.
-=======
-This line is added in feature branch.
->>>>>>> feature -->
-
-This line is added in main branch.
-
-This line is added in feature branch.
-
-This is a temporary change for stash.
+Exercise 1: Basic Git commands
+Exercise 2: Branch creation
+Exercise 3: File update in main branch
