@@ -16,3 +16,5 @@ This line is added in feature branch.
 This line is added in main branch.
 
 This line is added in feature branch.
+
+This is a temporary change for stash.
